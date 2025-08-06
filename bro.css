@@ -1,0 +1,55 @@
+/*counter*/
+
+/*#countlabel{
+    display: block;
+    font-family:Helvetica;
+    text-align: center;
+    font-size: 200px;
+}
+#containerBtn{
+    text-align: center;
+    
+}
+button{
+    padding: 10px 20px;
+    color: white;
+    background-color: rgb(10, 65, 65);
+    border-radius: 10px;
+    cursor: pointer;
+    font-size:20px ;
+    transition:background-color 0.5s;
+}
+button:hover{
+    background-color: rgb(76, 244, 152);
+}*/
+
+/*if else*/
+/*body{
+    font-family: Verdana;
+    text-align: center;
+}
+button{
+    font-size: 1.5rem;
+    border-radius:5px ;
+    background-color: white;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(150, 179, 179);
+}
+#p1{
+     font-size: 3rem;
+}*/
+
+/*check*/
+/*body{
+    font-family: sans-serif;
+    font-size: 1.5rem;
+}
+button{
+    font-family: sans-serif;
+    font-size: 1.5rem;
+}
+#subs{
+    font-size: 2rem;
+}*/
